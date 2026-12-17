@@ -2,6 +2,8 @@
 title: "The ground has moved beneath mathematics"
 date: 2026-12-17
 topic: research
+drafting_tool: Claude
+writing_credit: "Drafted with Claude and largely rewritten by Magnús M. Halldórsson."
 description: >-
   Yesterday I gave an open lecture at Reykjavik University on what the resolution of the
   Riemann hypothesis means for mathematics, and potentially for the sciences that are
