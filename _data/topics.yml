@@ -1,4 +1,4 @@
-# The five fixed topics. Keys are the values used in a post's `topic:` field
+# The dispatch topics. Keys are the values used in a post's `topic:` field
 # and in the topic page paths under /efni/. Do not rename a key once a post uses it.
 town-hall:
   name: Town-hall meeting
@@ -12,6 +12,9 @@ hofi:
 namsrad:
   name: Curriculum Council
   blurb: Námsráð HR, the university-wide curriculum council.
+research:
+  name: Research
+  blurb: AI in mathematical discovery and the work of understanding and communicating research.
 vefur:
   name: Web audits
   blurb: Automated checks of the university's public web pages.

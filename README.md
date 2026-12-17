@@ -8,7 +8,7 @@ A Jekyll site built by GitHub Pages from `main`; nothing to install locally.
 | | |
 |---|---|
 | `_posts/YYYY-MM-DD-slug.md` | one dispatch each; front matter `title`, `date`, `topic` |
-| `_data/topics.yml` | the five fixed topics; keys are the `topic:` values and the `/efni/<key>/` paths |
+| `_data/topics.yml` | the dispatch topics; keys are the `topic:` values and the `/efni/<key>/` paths |
 | `efni/<key>.md` | one index page per topic (four lines each) |
 | `um.md` | the About page |
 | `_layouts/` | `default` (masthead + footer), `post`, `topic` |
@@ -29,7 +29,12 @@ topic: town-hall      # one of the keys in _data/topics.yml
 ---
 ```
 
-The first paragraph is the excerpt shown on the front page, so make it stand alone.
+Set `description` to a standalone summary; it appears on the front page and below the
+post title. Without one, the front page uses the first paragraph. Set `drafting_tool`
+to the AI assistant used for a dispatch; older posts default to Claude.
+
+When adding a topic, add its key to `_data/topics.yml` and create the corresponding
+`efni/<key>.md` page.
 
 ## Hostname
 

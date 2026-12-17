@@ -36,7 +36,7 @@
 {{ content }}
 
 <footer>
-  <span>Drafted with Claude · checked and signed off by Magnús M. Halldórsson · <a href="{{ '/um/' | relative_url }}">About</a></span>
+  <span>{% if page.writing_credit %}{{ page.writing_credit | escape }}{% else %}Drafted with AI · checked and signed off by Magnús M. Halldórsson{% endif %} · <a href="{{ '/um/' | relative_url }}">About</a></span>
   <span>The theory side: <a href="https://magnusmh.is">magnusmh.is</a></span>
 </footer>
 
